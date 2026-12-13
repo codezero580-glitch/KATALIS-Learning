@@ -1,0 +1,119 @@
+{
+  "programs": [
+    {
+      "name": "Regular Class",
+      "description": "Sesi belajar berkala untuk memperkuat pemahaman materi secara bertahap.",
+      "icon": "menu_book",
+      "tag": "Belajar rutin"
+    },
+    {
+      "name": "Private Class",
+      "description": "Pendampingan personal dengan fokus pada kebutuhan dan target peserta.",
+      "icon": "person",
+      "tag": "Personal"
+    },
+    {
+      "name": "Intensive Class",
+      "description": "Pembelajaran lebih terfokus untuk persiapan ujian atau target akademik tertentu.",
+      "icon": "rocket_launch",
+      "tag": "Target khusus"
+    },
+    {
+      "name": "Consultation",
+      "description": "Diskusi terarah untuk membahas kesulitan materi dan strategi belajar.",
+      "icon": "forum",
+      "tag": "Konsultasi"
+    }
+  ],
+  "subjects": [
+    "Matematika",
+    "Fisika",
+    "Kimia",
+    "Bahasa Inggris",
+    "Informatika",
+    "Biologi",
+    "Bahasa Indonesia",
+    "Ekonomi",
+    "Akuntansi",
+    "Statistika"
+  ],
+
+  "mentors": [
+    {
+      "name": "Aditya Pratama",
+      "field": "Matematika & Statistika",
+      "bio": "Mendampingi pemahaman konsep matematika, statistika, analisis data, dan pemecahan masalah secara sistematis.",
+      "courses": ["Matematika", "Statistika"],
+      "image": "assets/mentors/Aditya Pratama.jpg"
+    },
+    {
+      "name": "Nadia Putri",
+      "field": "Kimia & Biologi",
+      "bio": "Berfokus pada pemahaman konsep ilmu kimia dan biologi, mulai dari teori dasar hingga penerapannya dalam kehidupan sehari-hari.",
+      "courses": ["Kimia", "Biologi"],
+      "image": "assets/mentors/Nadia Putri.jpg"
+    },
+    {
+      "name": "Rizky Mahendra",
+      "field": "Informatika & Matematika",
+      "bio": "Membantu peserta memahami logika komputasi, algoritma, pemrograman, serta penerapan matematika dalam teknologi.",
+      "courses": ["Informatika", "Matematika"],
+      "image": "assets/mentors/Rizky Mahendra.jpg"
+    },
+    {
+      "name": "Dinda Maharani",
+      "field": "Bahasa Indonesia & Ekonomi",
+      "bio": "Mendampingi pengembangan kemampuan literasi, komunikasi, pemahaman bahasa, serta analisis konsep ekonomi.",
+      "courses": ["Bahasa Indonesia", "Ekonomi"],
+      "image": "assets/mentors/Dinda Maharani.jpg"
+    },
+    {
+      "name": "Fajar Ramadhan",
+      "field": "Informatika & Fisika",
+      "bio": "Membimbing peserta memahami pemrograman, teknologi digital, logika komputasi, dan penerapan prinsip fisika.",
+      "courses": ["Informatika", "Fisika"],
+      "image": "assets/mentors/Fajar Ramadhan.jpg"
+    },
+    {
+      "name": "Salsabila Azzahra",
+      "field": "Bahasa Inggris & Bahasa Indonesia",
+      "bio": "Membantu meningkatkan kemampuan berbahasa, meliputi berbicara, menulis, membaca, tata bahasa, dan komunikasi efektif.",
+      "courses": ["Bahasa Inggris", "Bahasa Indonesia"],
+      "image": "assets/mentors/Salsabila Azzahra.jpg"
+    },
+    {
+      "name": "Rafi Alfarizi",
+      "field": "Akuntansi & Ekonomi",
+      "bio": "Mendampingi pemahaman prinsip akuntansi, pencatatan keuangan, analisis transaksi, dan konsep dasar ekonomi.",
+      "courses": ["Akuntansi", "Ekonomi"],
+      "image": "assets/mentors/Rafi Alfarizi.jpg"
+    },
+    {
+      "name": "Aulia Rahmawati",
+      "field": "Bahasa Indonesia & Bahasa Inggris",
+      "bio": "Membimbing pengembangan keterampilan komunikasi, literasi, penulisan, dan pemahaman teks dalam bahasa.",
+      "courses": ["Bahasa Indonesia", "Bahasa Inggris"],
+      "image": "assets/mentors/Aulia Rahmawati.jpg"
+    },
+    {
+      "name": "Kevin Wijaya",
+      "field": "Fisika & Matematika",
+      "bio": "Membantu peserta memahami konsep fisika, matematika terapan, mekanika, dan penyelesaian persoalan kuantitatif.",
+      "courses": ["Fisika", "Matematika"],
+      "image": "assets/mentors/Kevin Wijaya.jpg"
+    },
+    {
+      "name": "Intan Permatasari",
+      "field": "Statistika & Akuntansi",
+      "bio": "Mendampingi pemahaman analisis statistik, pengolahan data, perhitungan keuangan, dan interpretasi informasi numerik.",
+      "courses": ["Statistika", "Akuntansi"],
+      "image": "assets/mentors/Intan Permatasari.jpg"
+    }
+  ],
+  "days": ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu"],
+  "sessions": [
+    "08.00–10.00 (Pagi)",
+    "13.00–15.00 (Siang)",
+    "19.00–21.00 (Malam)"
+  ]
+}

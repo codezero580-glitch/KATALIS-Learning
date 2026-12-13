@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <title>Pendaftaran | KATALIS Learning</title>
+    <link rel="icon" type="image/png" href="assets/logo/katalis-logo.png" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html"
+          ><img
+            src="assets/logo/katalis-logo.svg"
+            alt=""
+            class="brand-mark"
+          /><span>KATALIS<span class="brand-light"> Learning</span></span></a
+        >
+        <button
+          class="menu-toggle"
+          aria-label="Buka navigasi"
+          aria-expanded="false"
+        >
+          <span class="material-symbols-rounded">menu</span>
+        </button>
+        <nav class="main-nav" aria-label="Navigasi utama">
+          <a href="index.html">Beranda</a><a href="program.html">Program</a
+          ><a href="mata-pelajaran.html">Mata Pelajaran</a
+          ><a href="mentor.html">Mentor</a><a href="jadwal.html">Jadwal</a
+          ><a href="peserta.html">Data Peserta</a
+          ><a href="pendaftaran.html" class="nav-cta"
+            >Daftar Sekarang <span>↗</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">REGISTRATION</span>
+          <h1>Formulir pendaftaran</h1>
+          <p>
+            Lengkapi informasi berikut untuk mengajukan sesi belajar di KATALIS
+            Learning.
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container form-layout">
+          <aside class="form-aside">
+            <span class="icon-tile"
+              ><span class="material-symbols-rounded">edit_document</span></span
+            >
+            <h2>Mulai perjalanan belajarmu</h2>
+            <p>
+              Pastikan data yang dimasukkan benar. Periksa kembali sebelum mengirimkan formulir pendaftaran.
+            </p>
+          </aside>
+          <form id="registration-form" class="form-card" novalidate>
+            <div id="form-message" class="notice hidden" role="status"></div>
+            <div class="form-section-title">
+              <span>01</span>
+              <div>
+                <h3>Informasi pribadi</h3>
+                <p>Data kontak peserta.</p>
+              </div>
+            </div>
+            <div class="form-grid">
+              <label>
+                Nama lengkap *
+                <input
+                  type="text"
+                  name="nama"
+                  id="nama"
+                  placeholder="Nama sesuai identitas"
+                  required
+                  minlength="3"
+                  maxlength="100"
+                  pattern="[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ .'-]{1,98}[A-Za-zÀ-ÿ.]"
+                  title="Masukkan nama minimal 3 karakter menggunakan huruf."
+                  autocomplete="name"
+                />
+              </label>
+
+              <label>
+                Email *
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  placeholder="nama@email.com"
+                  required
+                  maxlength="254"
+                  autocomplete="email"
+                />
+              </label>
+
+              <label>
+                Nomor WhatsApp *
+                <input
+                  type="tel"
+                  name="whatsapp"
+                  id="whatsapp"
+                  placeholder="08xxxxxxxxxx"
+                  required
+                  minlength="9"
+                  maxlength="18"
+                  pattern="(\+62|62|0)[0-9]{8,15}"
+                  title="Gunakan nomor Indonesia, misalnya 081234567890 atau +6281234567890."
+                  autocomplete="tel"
+                />
+              </label>
+
+              <label>
+                Jenjang pendidikan *
+                <select name="jenjang" id="jenjang" required>
+                  <option value="">Pilih jenjang</option>
+                  <option value="D3">D3</option>
+                  <option value="D4">D4</option>
+                  <option value="S1">S1</option>
+                  <option value="S2">S2</option>
+                </select>
+              </label>
+
+              <label class="full">
+                Asal perguruan tinggi *
+                <input
+                  type="text"
+                  name="perguruanTinggi"
+                  id="perguruanTinggi"
+                  placeholder="Nama perguruan tinggi"
+                  required
+                  minlength="3"
+                  maxlength="150"
+                  autocomplete="organization"
+                />
+              </label>
+            </div>
+            <div class="form-section-title">
+              <span>02</span>
+              <div>
+                <h3>Preferensi belajar</h3>
+                <p>Pilih kebutuhan pendampinganmu.</p>
+              </div>
+            </div>
+            <div class="form-grid">
+              <label
+                >Program belajar *<select name="program" id="program" required>
+                  <option value="">Memuat program...</option>
+                </select></label
+              >
+              <label
+                >Mata pelajaran *<select
+                  name="mataPelajaran"
+                  id="mataPelajaran"
+                  required
+                >
+                  <option value="">Memuat mata pelajaran...</option>
+                </select></label
+              >
+              <label
+                >Mentor pilihan *<select name="mentor" id="mentor" required>
+                  <option value="">Memuat mentor...</option>
+                </select></label
+              >
+              <label
+                >Jadwal pilihan *<select name="jadwal" id="jadwal" required>
+                  <option value="">Memuat jadwal...</option>
+                </select></label
+              >
+              <label class="full"
+                >Catatan tambahan<textarea
+                  name="catatan"
+                  id="catatan"
+                  rows="4"
+                  placeholder="Ceritakan materi atau target belajar yang ingin dicapai (opsional)."
+                ></textarea>
+              </label>
+            </div>
+            <p class="required-note">* Wajib diisi</p>
+            <button type="submit" class="btn btn-primary btn-wide">
+              Kirim pendaftaran
+              <span class="material-symbols-rounded">arrow_forward</span>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand brand-footer" href="index.html"
+          ><img src="assets/logo/katalis-logo.svg" alt="" /><span
+            >KATALIS<span class="brand-light"> Learning</span></span
+          ></a
+        >
+        <p>Academic Support &amp; Learning Platform</p>
+        <small>© 2026 KATALIS Learning.</small>
+      </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
