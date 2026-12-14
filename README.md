@@ -268,7 +268,7 @@ Bagian ini menyediakan akses langsung menuju website KATALIS Learning serta vide
 | Keterangan | Tautan |
 |---|---|
 | Website KATALIS Learning | [KATALIS-Learning](https://codezero580-glitch.github.io/KATALIS-Learning/) |
-| Video Demonstrasi YouTube | [Demonstrasi Video](https://youtu.be/PSB5y7fPzuI) |
+| Video Demonstrasi YouTube | [Demonstrasi Video](https://youtu.be/japHMBIvJrI?si=g-olwWKYI669ZkwR) |
 
 ### Website
 Website KATALIS Learning dapat diakses melalui tautan berikut:
@@ -278,7 +278,7 @@ Website KATALIS Learning dapat diakses melalui tautan berikut:
 ### Video Demonstrasi
 Video demonstrasi memperlihatkan proses penggunaan website, penjelasan setiap halaman, serta cara kerja fitur-fitur yang tersedia.
 
-**[Tonton Video Demonstrasi KATALIS Learning di YouTube](https://youtu.be/PSB5y7fPzuI)**
+**[Tonton Video Demonstrasi KATALIS Learning di YouTube](https://youtu.be/japHMBIvJrI?si=g-olwWKYI669ZkwR)**
 
 ---
 
